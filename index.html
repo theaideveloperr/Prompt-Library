@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Vibe Coding Library</title>
+<meta name="description" content="A searchable catalog of vibe-coding prompts for Cursor, v0, Bolt, Claude Code, and more." />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <span class="catalog-tag">prompt catalog · v1</span>
+  <h1>The Vibe Coding <span>Library</span></h1>
+  <p>A hand-picked catalog of ready-to-paste prompts for building real things with AI coding tools.</p>
+</header>
+
+<div class="controls">
+  <div class="search-row">
+    <span class="prompt-char">&gt;</span>
+    <input type="text" id="search" placeholder="Search by keyword, tool, or category…" autocomplete="off" />
+    <span class="count" id="count"></span>
+  </div>
+
+  <div class="filter-groups">
+    <div class="filter-group">
+      <span class="label">Tool</span>
+      <div class="chip-row" id="tool-chips"></div>
+    </div>
+    <div class="filter-group">
+      <span class="label">Category</span>
+      <div class="chip-row" id="category-chips"></div>
+    </div>
+  </div>
+</div>
+
+<main class="grid" id="grid"></main>
+
+<footer class="site-footer">
+  built for builders — copy, paste, ship
+</footer>
+
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal">
+    <button class="modal-close" id="modal-close">✕</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<script src="prompts.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
